@@ -180,13 +180,13 @@
     "notes": "أيقونة"
   },
   {
-    "name": "المتجر",
-    "package": "com.mystore.app",
-    "versionCode": 3,
-    "versionName": "1.2",
-    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/karamstore.apk",
-    "sha256": "bd0e2d2ea3cc1c8ebe628a1359879fccd9c997d92dd9de513a185e72ed9fb056",
-    "size": "0.6 MB",
-    "notes": ""
+  "name": "المتجر",
+  "package": "com.mystore.app",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V2/Store.apk",
+  "sha256": "",
+  "size": "0.6 MB",
+  "notes": "تصميم جديد"
   }
 ]
