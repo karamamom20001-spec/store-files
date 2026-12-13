@@ -7,5 +7,15 @@
     "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/YouTubekaram.apk",
     "sha256": "1f84b6e8a225623c1bd3480cef1a1ce7a4b815716aecbabb86f52ffeaf3aa99a",
     "notes": "YouTube Karam - ReVanced"
+  },
+  {
+    "name": "دراما لايف",
+    "package": "com.sneig.livedrama",
+    "versionCode": 186,
+    "versionName": "13.0.3",
+    "url": "https://raw.githubusercontent.com/karamamom20001-spec/store-files/main/dramalive1.apk",
+    "sha256": "730b3ea7e3275481d4da60aa66db9f59eba240aa0c894c11d7b1247bcf6a4a31",
+    "size": "16 MB",
+    "notes": ""
   }
 ]
