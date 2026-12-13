@@ -1,4 +1,5 @@
 [
+[
   {
     "name": "YouTube Karam",
     "package": "app.revanced.android.youtube",
@@ -6,6 +7,7 @@
     "versionName": "20.40.45",
     "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/YouTubekaram.apk",
     "sha256": "1f84b6e8a225623c1bd3480cef1a1ce7a4b815716aecbabb86f52ffeaf3aa99a",
+    "size": "172 MB",
     "notes": "YouTube Karam - ReVanced"
   },
   {
@@ -27,5 +29,155 @@
     "sha256": "76eccba5c43ad50d6ba5e0cebedf5ee146043ff1b8738e808351aa4e0f305ef9",
     "size": "57 MB",
     "notes": "لوحة مفاتيح جوجل"
+  },
+  {
+    "name": "Headunit Revived",
+    "package": "com.andrerinas.headunitrevived",
+    "versionCode": 112,
+    "versionName": "0.3.12",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/DiAuto-v0_3_12__1_.apk",
+    "sha256": "b0c0db4d76c9cacc7b6f40fa2ee79d343045e316ee625fbff7f1776c26add9a4",
+    "size": "11 MB",
+    "notes": "أندرويد أوتو للشاشات"
+  },
+  {
+    "name": "DiPlay",
+    "package": "com.shihab.diplay",
+    "versionCode": 40,
+    "versionName": "0.2.21",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/DiPlay-0_2_21.apk",
+    "sha256": "916c0708beb1022d4ea9678ff6a46dfb6d234f707837a2cbd80d615e8e2bb2e3",
+    "size": "18 MB",
+    "notes": "عرض شاشة الهاتف على السيارة"
+  },
+  {
+    "name": "Waze",
+    "package": "com.waze",
+    "versionCode": 1030462,
+    "versionName": "4.103.1.2",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/Waze_Navigation___Live_Traffic_4_103_1_2_APKPure.apk",
+    "sha256": "528033ebf8c811afadbd6d3391ad26920eb665ca82fb7f4e590df1ba5efcdf76",
+    "size": "97 MB",
+    "notes": "ملاحة وحركة مرور مباشرة"
+  },
+  {
+    "name": "NewPipe",
+    "package": "org.schabi.newpipe",
+    "versionCode": 1013,
+    "versionName": "0.28.8",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/NewPipe_v0_28_8.apk",
+    "sha256": "d9fb2540b3a2a0b059c73a296f0cda1c06738426d013c626dbf088aea66629b3",
+    "size": "10 MB",
+    "notes": "مشغّل يوتيوب خفيف"
+  },
+  {
+    "name": "MicroG (ReVanced)",
+    "package": "app.revanced.android.gms",
+    "versionCode": 250932004,
+    "versionName": "0.3.13.2.250932",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/microg-07909.apk",
+    "sha256": "62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65",
+    "size": "101 MB",
+    "notes": "مطلوب لتسجيل الدخول في يوتيوب المعدّل"
+  },
+  {
+    "name": "Prism Music",
+    "package": "com.prism.music",
+    "versionCode": 58,
+    "versionName": "1.8.2.1",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/Prism.apk",
+    "sha256": "d79f3ed059914f2f5d83d1fe061a639f3f3e7fe2c7a1c515d1f1b7db15e77099",
+    "size": "28 MB",
+    "notes": "مشغّل موسيقى"
+  },
+  {
+    "name": "Equalizer",
+    "package": "com.jazibkhan.equalizer",
+    "versionCode": 153,
+    "versionName": "4.9.6",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/Equalizer_tech7_online.apk",
+    "sha256": "7c73a1fceffd99b0a96fc874fffc20180da039d2ebfeb700d7fc8c4768b89638",
+    "size": "7.7 MB",
+    "notes": "معادل صوت"
+  },
+  {
+    "name": "XEQ",
+    "package": "com.frack.xeq",
+    "versionCode": 415,
+    "versionName": "36.8.0",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/XEQ_36_8_0.apk",
+    "sha256": "3b72bee46de8f705e190c845606653c7c2e0c5cfe7e4f6f3ed2f44653c7dca98",
+    "size": "8.0 MB",
+    "notes": "معادل صوت متقدّم"
+  },
+  {
+    "name": "AVAS Control",
+    "package": "com.research.avascontrol",
+    "versionCode": 1,
+    "versionName": "1.0",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/AVAS_Control_1_0.apk",
+    "sha256": "778b59e2f972cdefe0c777305692d4bff0bd98b0086191f6a5ac602f7255cc6b",
+    "size": "5.0 MB",
+    "notes": "التحكم بصوت AVAS"
+  },
+  {
+    "name": "Panels",
+    "package": "com.fossor.panels",
+    "versionCode": 1564,
+    "versionName": "1.564",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/Panels_1_564.apk",
+    "sha256": "fc2d8c0e9992bc853cbfbc5c48634a022ba8916f858f8871583b67b1f7715eb1",
+    "size": "5.7 MB",
+    "notes": "لوحات اختصارات جانبية"
+  },
+  {
+    "name": "Back Button",
+    "package": "nu.back.button",
+    "versionCode": 5,
+    "versionName": "1.2.0",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/Back_Button_-_Anywhere_1_2_0.apk",
+    "sha256": "1ea675b78b7fa3ada1073910a00342738cf5ccea7c34836d7891a54269305b36",
+    "size": "3.3 MB",
+    "notes": "زر رجوع عائم"
+  },
+  {
+    "name": "Screen Orientation",
+    "package": "ahapps.controlthescreenorientation",
+    "versionCode": 22,
+    "versionName": "4.2",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/Control_Screen_Orientation_ahapps_controlthescreenorientation_v.apk",
+    "sha256": "01718328a6b3809376b40c5e184a7d415290a09660c73fc9dc25623ebae888f5",
+    "size": "3.2 MB",
+    "notes": "التحكم باتجاه الشاشة"
+  },
+  {
+    "name": "WiFi Manager",
+    "package": "org.kman.WifiManager",
+    "versionCode": 40030001,
+    "versionName": "4.3.0-230-nicolas",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/WiFi.apk",
+    "sha256": "0d411ed663c93a3f54d917a17a7bc6d363018fb6a6e71c88efec617a1ebe46e0",
+    "size": "3.3 MB",
+    "notes": "إدارة شبكات الواي فاي"
+  },
+  {
+    "name": "NetMirror",
+    "package": "app.netmirror.newtv",
+    "versionCode": 999999,
+    "versionName": "9.33.0",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/Netflix_9_33_0__app_netmirror_newtv_.apk",
+    "sha256": "0ba85109a289b4197d0316830a06e32f37634c6e46e88496eddfe30512a736c6",
+    "size": "58 MB",
+    "notes": "عميل طرف ثالث غير رسمي"
+  },
+  {
+    "name": "Karam Icon",
+    "package": "com.carx.engkaramamom",
+    "versionCode": 1,
+    "versionName": "1.0",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/android_icon_FINAL_clone_sign_sign.apk",
+    "sha256": "22bfc62cfbe5f6b7c44e442b5da0d0679a34307c7014944aeeb8226c3d516e15",
+    "size": "0.3 MB",
+    "notes": "أيقونة"
   }
 ]
