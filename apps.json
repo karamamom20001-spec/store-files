@@ -178,5 +178,15 @@
     "sha256": "22bfc62cfbe5f6b7c44e442b5da0d0679a34307c7014944aeeb8226c3d516e15",
     "size": "0.3 MB",
     "notes": "أيقونة"
+  },
+  {
+    "name": "المتجر",
+    "package": "com.mystore.app",
+    "versionCode": 3,
+    "versionName": "1.2",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/karamstore.apk",
+    "sha256": "bd0e2d2ea3cc1c8ebe628a1359879fccd9c997d92dd9de513a185e72ed9fb056",
+    "size": "0.6 MB",
+    "notes": ""
   }
 ]
