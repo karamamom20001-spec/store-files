@@ -17,5 +17,15 @@
     "sha256": "730b3ea7e3275481d4da60aa66db9f59eba240aa0c894c11d7b1247bcf6a4a31",
     "size": "16 MB",
     "notes": ""
+  },
+  {
+    "name": "Gboard",
+    "package": "com.google.android.inputmethod.latin",
+    "versionCode": 128278197,
+    "versionName": "13.6.12",
+    "url": "https://github.com/karamamom20001-spec/store-files/releases/download/V1/gbord.apk",
+    "sha256": "76eccba5c43ad50d6ba5e0cebedf5ee146043ff1b8738e808351aa4e0f305ef9",
+    "size": "57 MB",
+    "notes": "لوحة مفاتيح جوجل"
   }
 ]
