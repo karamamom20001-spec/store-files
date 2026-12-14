@@ -179,14 +179,15 @@
     "size": "0.3 MB",
     "notes": "أيقونة"
   },
-  {
-    "name": "كرم ستور",
-    "package": "com.mystore.app",
-    "versionCode": 7,
-    "versionName": "1.6",
-    "url": "https://raw.githubusercontent.com/karamamom20001-spec/store-files/main/Store%20(4).apk",
-    "sha256": "",
-    "size": "",
-    "notes": "تصميم ذهبي فاخر وشاشة افتتاح وأيقونة جديدة"
-  }
+  
+{
+  "name": "كرم ستور",
+  "package": "com.mystore.app",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "url": "https://raw.githubusercontent.com/karamamom20001-spec/store-files/main/Store%20(4).apk",
+  "sha256": "aa040496069b7fc920b107915aa342ee18ffd40684584f3dc9a46a7ceb9cf77d",
+  "size": "695409",
+  "notes": "تصميم ذهبي فاخر وشاشة افتتاح وأيقونة جديدة"
+}
 ]
