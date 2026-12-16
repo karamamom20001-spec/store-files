@@ -190,4 +190,15 @@
   "size": "695409",
   "notes": "تصميم ذهبي فاخر وشاشة افتتاح وأيقونة جديدة"
 }
+  
+  {
+  "name": "ReVanced Manager",
+  "package": "com.revanced.net.revancedmanager",
+  "versionCode": 364,
+  "versionName": "3.6.4",
+  "url": "https://raw.githubusercontent.com/karamamom20001-spec/store-files/main/com.revanced.net.revancedmanager.apk",
+  "sha256": "91055566a4923b86883b8faa97f93bba3318c597dffea4e2e9efd399523d9af9",
+  "size": "2508203",
+  "notes": "ReVanced Manager 3.6.4"
+  }
 ]
